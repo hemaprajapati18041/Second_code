@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <title>Ecommerce - Contact Page</title>
+    <link rel="icon" type="image/x-icon" href="./img/logo.png">
+    <!-- bootstrap css link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <!-- bootstrap js link -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <!-- icons link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <!-- external css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--navbar start-->
+    <nav class="navbar navbar-expand-lg navbar_color">
+        <a class="navbar-brand" href="#"><img src="img/logo.png" alt="" class="logo_img"></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar" aria-controls="navbar"
+            aria-expanded="false" aria-label="Toggle navigation"><span class="navebar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav m-auto">
+                <li class="nav-item active">
+                    <a class="nav-link text-white" href="index.html">
+                        <i class="fa-solid fa-house"></i> Home</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link text-white" href="about.html">
+                        <i class="fa-solid fa-a"></i> About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="services.html">
+                        <i class="fa-brands fa-servicestack"></i> Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="gallery.html">
+                        <i class="fa-solid fa-image"></i> Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="product.html">
+                        <i class="fa-brands fa-product-hunt"></i> Product</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="contact.html">
+                        <i class="fa-solid fa-phone"></i> Contact Us</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="register.html"><i class="fa-solid fa-user"></i>Register</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="login.html"><i
+                            class="fa-solid fa-right-to-bracket"></i>Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- navbar end -->
+    <div class="about" id="about">
+        <h2>Contact Us</h2>
+    </div>
+    <div class="container-fluid">
+        <div class="row py-5">
+            <div class="col-md-12">
+                <h2 class="text-center text-danger">Contact <span class="text-info">Us</span></h2>
+            </div>
+        </div>
+        <div class="row py-3">
+            <div class="col-md-10 mx-auto">
+                <div class="row">
+                    <div class="col-md-6">
+                        <!--form-->
+                        <form action="index.html" name="ContactForm" onsubmit="return validateContactForm()"
+                            method="post">
+                            <div class="form-group">
+                                <label>Name : </label>
+                                <input type="text" class="form-control" placeholder="Enter your name" name="name">
+                                <div class="error" id="nameErr"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label> email: </label>
+                                <input type="text" class="form-control" placeholder="Enter your email here"
+                                    name="email">
+                                <div class="error" id="emailErr"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label> Mobile : </label>
+                                <input type="text" class="form-control" placeholder="Enter your mobile here"
+                                    name="moile" maxlength="10">
+                                <div class="error" id="mobileErr"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label> Message : </label>
+                                <textarea name="message" placeholder="Enter your message here"
+                                    class="form-control"></textarea>
+                                <div class="error" id="messageErr"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="submit" class="btn btn-secondary" value="Contact Us">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="offset-md-1 col-md-5">
+                        <!--details -->
+                        <div class="text-center">
+                            <h3 class="text-danger"><i class="fa-solid fa-envelope"></i></h3>
+                            <h6 class="text-info">Email</h6>
+                            <p class="text-secondary">abc@hnbinfo.com</p>
+                        </div>
+                        <div class="text-center my-2">
+                            <h3 class="text-danger">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </h3>
+                            <h6 class="text-info">Mobile No</h6>
+                            <p class="text-secondary">+91 90000000000</p>
+                        </div>
+
+                        <div class="text-center my-2">
+                            <h3 class="text-danger">
+                                <i class="fa-solid fa-location"></i>
+                            </h3>
+                            <h6 class="text-info">Address</h6>
+                            <p class="text-secondary">H&B Computer Education <br>near maninagar railway Station</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--contact section End-->
+
+    <!--footer section start-->
+    <div class="container-fluid navbar_color">
+        <div class="row py-3">
+            <div class="col-md-12 text-center text-white">
+                All rights reserved @ 2025 | made by <a href="https://hnbinfo.com"
+                    class="text-decoration-none text-white">H & B</a>
+            </div>
+        </div>
+    </div>
+    <!--footer section End -->
+    <script src="script.js"></script>
+</body>
+
+</html>

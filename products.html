@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="./img/logo.png">
+    <!-- bootstrap css link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <!-- bootstrap js link -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <!-- icons link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <!-- external css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-lg navbar_color">
+        <a class="navbar-brand" href="#"><img src="img/logo.png" alt="" class="logo_img"></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar" aria-controls="navbar"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav m-auto">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link text-white" href="about.html"><i class="fa-solid fa-a"></i> About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="services.html"><i class="fa-brands fa-servicestack"></i>
+                        Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="gallery.html"><i class="fa-solid fa-image"></i> Gallery</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link text-white" href="product.html"><i class="fa-brands fa-product-hunt"></i>
+                        Product</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="contact.html"><i class="fa-solid fa-phone"></i> Contact Us</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="register.html"><i class="fa-solid fa-user"></i> Register</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="login.html"><i class="fa-solid fa-right-to-bracket"></i>
+                        Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- product section start -->
+    <div class="container-fluid">
+        <div class="row py-3">
+            <div class="col-md-10 mx-auto">
+                <div class="row py-5">
+                    <div class="col-md-6">
+                        <!--original image-->
+                        <img src="img/product1.jpg" alt="" class="product_images1" width="500px"
+                            height="500px">
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="row">
+                            <div class="col-md-5 offset-md-1">
+                                <!--second images-->
+                                <img src="img/product1_1.jpg" alt="" class="product_images2"
+                                    width="500px" height="500px">
+                            </div>
+                            <div class="col-md-5 offset-md-1">
+                                <!--third images-->
+                                <img src="img/product1_2.jpg" alt="" class="product_images2"
+                                    width="500px" height="500px">
+                            </div>
+                        </div>
+                        <!--description-->
+                        <h3 class="text-center py-3">Electronics Camera</h3>
+                        <div class="card-subtitle">Rs <strong><strike class="text-danger">18000</strike>
+                                <span>15000 <sup class="badge badge-warning">18% off</sup></span></strong></div>
+                        <p class="text-muted text-justify">
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi soluta eligendi cumque
+                            pariatur, esse alias, consequuntur maxime repudiandae aut quasi modi totam dolores
+                            voluptatum sit, ad quaerat obcaecati tempora. Odit mollitia quis minima. Maxime rerum eius
+                            aperiam nulla eveniet voluptatibus, ab, expedita quas distinctio recusandae earum similique
+                            voluptatum quisquam fuga provident reiciendis ducimus eos dolor eligendi architecto
+                            temporibus! At voluptatibus culpa reiciendis magnam eius eos in amet corrupti est atque
+                            itaque enim tempora qui consequuntur, incidunt neque! Mollitia, quibusdam tempora?
+                        </p>
+                        <div class="d-flex justify-content-start py-3">
+                            <button type="button" class="btn btn-primary mx-2"
+                                onclick="alert('Product Buying Successfully')">Buy Now</button>
+                            <button class="btn btn-success"><a href="product.html"
+                                    class="text-decoration-none text-white">Go Back</a></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- product section end -->
+
+    <!-- footer section start -->
+    <div class="container-fluid navbar_color">
+        <div class="row py-3">
+            <div class="col-md-12 text-center text-white">
+                All rights reserved @ 2025 | Made by <a href="https://hnbinfo.com"
+                    class="text-decoration-none text-white">H & B</a>
+            </div>
+        </div>
+    </div>
+    <!-- footer section End -->
+
+</body>
+
+</html>

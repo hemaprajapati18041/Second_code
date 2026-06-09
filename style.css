@@ -1,0 +1,98 @@
+/* font link */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+.navbar_color{
+    background-image: linear-gradient(to left,rgb(241, 182 ,71),rgb(243,105 ,133),rgb(243,130, 89),rgb(243,105, 133), rgb(241, 182, 71));
+}
+.logo_img{
+    width: 100px;
+    height: 60px;
+}
+.banner_img{
+    width: 100% !important;
+    height: 450px !important;
+}
+.about_img{
+    width: 100%;
+    height: 300px;
+    animation-name: about;
+    animation-timing-function: linear;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+@keyframes about{
+    0%{
+        transform: translateY(-15px);   
+    }
+    50%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(15px);
+    }
+}
+.about_content{
+    text-align: justify;
+}
+.card_1{
+    background-color: rgb(55, 189,241);
+    color: white !important;
+    border-radius: 10px !important;
+}
+.card_2{
+    background-color: rgb(245, 80, 51);
+    color: white !important;
+    border-radius: 10px !important;
+}
+.card_3{
+    background-color: rgb(253, 48,93);
+    color: white !important;
+    border-radius: 10px !important;
+}
+.card_1,.card_2,.card_3{
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: linear;
+}
+.card_1:hover,.card_2:hover,.card_3:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 1.5px 2px grey;
+}
+.products_img{
+    width: 100%;
+    height: 250px;
+}
+.IMG_images{
+    width: 100%;
+    height: 300px;
+}
+.error{
+    color: rgb(167, 18, 18);
+}
+.about{
+    background-image: url("../amazon.jpg");
+    background-size: 100% 350px;
+    height: 350px;
+    position: relative;
+}
+.about h2{
+    position: absolute;
+    top: 35%;
+    left: 45%;
+    color: white;
+}
+.roduct_images1{
+    width: 100%;
+    height: 450px;
+}
+.product_images2{
+    width: 100%;
+    height: 250px;
+}
